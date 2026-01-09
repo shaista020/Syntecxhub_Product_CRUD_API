@@ -82,13 +82,19 @@ http://localhost:5000/api/products
 
 **Create product (POST)**  
 ![Create product](screenshots/create_product.png)
-
+![alt text](image.png)
 **Get products (GET)**  
 ![Get products](screenshots/get_products.png)
-
+![alt text](image-1.png)
 **Update product (PUT)**  
 ![Update product](screenshots/update_product.png)
-
-**Delete product (DELETE)**  
-![Delete product](screenshots/delete_product.png)
-
+![alt text](image-2.png)
+ 
+Filter by Category
+![alt text](image-3.png)
+Get All Products (Pagination) 
+![alt text](image-4.png)
+Filter by Price Range
+![alt text](image-5.png)
+delete
+![alt text](image-6.png)
