@@ -33,7 +33,7 @@ It implements a **RESTful API** with full CRUD operations for managing a **Produ
 ## 📁 Project Structure
 ``` bash
 
-Syntecxhub_User_CRUD_API/
+Syntecxhub_Product_CRUD_API/
 ├── config/
 │ └── db.js  
 ├── controllers/
